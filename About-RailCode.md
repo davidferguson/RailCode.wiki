@@ -22,8 +22,8 @@ RailCode was created as a web-app mainly using PHP for any back-end scripts (e.g
 
 Everything we created is released either under the MIT License (for the code) or the creative commons attribution sharealike 4.0 license for the images and documentation. This allows anyone to take our work and adapt it for their own use without worrying about the restrictions of copyright (e.g: permission, fees, royalties).
 
-RailCode can also be easily extended - even if you do not know any programming. We designed RailCode from the code to be extendable easily, and documentation on how to extend RailCode can be found on our [[Extending RailCode]] wiki page.
+RailCode can also be easily extended - even if you do not know any programming. We designed RailCode from the code to be extendible easily, and documentation on how to extend RailCode can be found on our [[Extending RailCode]] wiki page.
 
 ###Anything and everything else...
 
-If you have any other questions about RailCode, do not hesitate to contact either David or Andrew Ferguson through the contact information provided by GitHub.
+If you have any other questions about RailCode, do not hesitate to contact either David or Andrew Ferguson through the contact information provided by GitHub, or through andrewferguson500@gmail.com or fergusondavid6@gmail.com

@@ -26,4 +26,4 @@ RailCode can also be easily extended - even if you do not know any programming. 
 
 ###Anything and everything else...
 
-If you have any other questions about RailCode, do not hesitate to contact either David or Andrew Ferguson through the contact information provided by GitHub, or through andrewferguson500@gmail.com or fergusondavid6@gmail.com
+If you have any other questions about RailCode, do not hesitate to contact either David or Andrew Ferguson through the contact information provided by GitHub.
